@@ -49,12 +49,12 @@ vv-login/
 
 ## 🖥️ Local server setup (run it on your PC)
 
-You will run the VV Login server **on your own computer**. Your PC is the server, and you open the app in your browser at `http://127.0.0.1:3000`. The data is stored online in MongoDB Atlas.
+You will run the VV Login server **on your own computer**. Your PC is the server, and you open the app in your browser at `http://workshoplogin.duckdns.org:3000`. The data is stored online in MongoDB Atlas.
 
 ```
   Your PC                                            Internet
  ┌──────────────────────────────────────────┐      ┌──────────────────┐
- │  Browser  ──▶  http://127.0.0.1:3000      │      │                  │
+ │  Browser  ──▶http://workshoplogin.duckdns.org:3000     │      │                  │
  │                    │                      │      │  MongoDB Atlas   │
  │                    ▼                      │      │  (your database) │
  │  React frontend ──▶ Express API            │      │                  │

@@ -13,7 +13,7 @@ export default defineConfig({
     host: "127.0.0.1",
     proxy: {
       "/api": {
-        target: "http://127.0.0.1:3000",
+        target: "http://workshoplogin.duckdns.org:3000",
         changeOrigin: true,
       },
     },
