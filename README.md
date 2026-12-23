@@ -85,5 +85,3 @@ GitHub: "@rakshithacr13" (https://github.com/rakshithacr13)
 
 ---
 
-Developed as part of the Avinya Techknows Workshop.
-
